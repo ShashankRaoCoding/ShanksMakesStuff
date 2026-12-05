@@ -1,0 +1,15 @@
+<ol class="timeline">
+  {%- for e in site.data.experience -%}
+  <li>
+    <p class="when">{{ e.when }}</p>
+    <div class="what">
+      <h3>{{ e.role }}, <span class="org">{{ e.org }}</span></h3>
+      <ul>
+        {%- for pt in e.points -%}
+        <li>{{ pt | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+        {%- endfor -%}
+      </ul>
+    </div>
+  </li>
+  {%- endfor -%}
+</ol>
