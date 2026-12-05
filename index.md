@@ -82,9 +82,9 @@ Outside the lab and code editor, I play the guitar, write fantasy stories, and o
 
 ---
 
-> **AllPlot** *(formerly GWASExplorer.com)*
+> **AllPlot** *(formerly GWASExplorer.com, no longer in development)*
 >
-> A free, open-source, no-code browser-based GWAS summary statistics visualiser designed to adapt to your data’s format. GWASExplorer.com has been retired and replaced by AllPlot in this site’s tools section. ⚠️ *Not affiliated with the GWAS Explorer by the NCI*
+> A free, open-source, no-code browser-based GWAS summary statistics visualiser designed to adapt to your data’s format. GWASExplorer.com has been retired and replaced by AllPlot in this site’s tools section. AllPlot still works but isn’t being worked on now. ⚠️ *Not affiliated with the GWAS Explorer by the NCI*
 >
 > [Open AllPlot](./Tools/AllPlot.html)
 
