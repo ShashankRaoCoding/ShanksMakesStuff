@@ -8,4 +8,4 @@ These are a collection of tools I’ve written to make my life easier. Feel free
 - [kenkyu 研究](https://github.com/ShashankRaoCoding/kenkyu)
 - [Nagare 流](https://github.com/ShashankRaoCoding/nagare) *(beta)*
 - [Tsuki](https://github.com/ShashankRaoCoding/tsuki)
-- [AllPlot](./AllPlot.html) *(no longer in development)*
+- [Quick Plot](./Quick-Plot.html) *(superseded by Nagare)*

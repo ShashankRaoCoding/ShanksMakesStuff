@@ -13,6 +13,6 @@ These are a collection of tools I’ve written to make my life easier. Feel free
 
 ## No longer in development
 
-- [AllPlot](./AllPlot.html): a no-code GWAS summary statistics visualiser (formerly GWASExplorer.com). Still usable, but not being worked on now.
+- [Quick Plot](./Quick-Plot.html): a no-code GWAS summary statistics visualiser (formerly AllPlot and GWASExplorer.com). Still usable, but superseded by [Nagare](https://github.com/ShashankRaoCoding/nagare).
 
 [About Tools](./About-Tools)
