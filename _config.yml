@@ -1,0 +1,30 @@
+title: ShanksMakesStuff
+description: Shashank Rao's digital garden — biology, code, and things I make.
+url: "https://www.shanksmakesstuff.com"
+author: Shashank Rao
+
+theme: minima
+minima:
+  social_links:
+    github: ShashankRaoCoding
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-redirect-from
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+header_pages:
+  - Blog/index.md
+  - Project-Pages/index.md
+  - Tools/index.md
+  - Links/index.md
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
