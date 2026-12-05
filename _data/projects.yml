@@ -1,0 +1,66 @@
+# Projects shown on the home page and the Projects page, newest first.
+# links: list of {label, url}. note: optional short status line.
+
+- name: kenkyu
+  summary: A literature review and writing tool. Tag each paper with the claims it can support, then find the right citation while you write, without bouncing between a reference manager and a word processor.
+  links:
+    - label: View on GitHub
+      url: https://github.com/ShashankRaoCoding/kenkyu
+
+- name: Nagare
+  summary: A node-based workflow tool for Python. Write ordinary functions, then wire them together on a canvas into a pipeline, in the spirit of Blender's node editor.
+  links:
+    - label: View on GitHub
+      url: https://github.com/ShashankRaoCoding/nagare
+
+- name: Tsuki
+  summary: A personal knowledge manager that runs in the browser. Notes, contacts, emails and finances live in one place and link to each other, with small apps built by friends sharing the same data.
+  note: Being rebuilt as a browser app.
+  links:
+    - label: About Tsuki
+      url: /Project-Pages/Tsuki
+    - label: View on GitHub
+      url: https://github.com/ShashankRaoCoding/tsuki
+
+- name: yozora
+  summary: A command-line tool (yzr) for working with tabular data in the terminal, including SQL queries over CSV piped in from other commands. Installs with pip.
+  links:
+    - label: View on GitHub
+      url: https://github.com/ShashankRaoCoding/yozora
+
+- name: kyoyu
+  summary: Turns a prebuilt binary, such as a Go program, into a pip-installable package and uploads it to PyPI, so Python users can install your tool the way they install everything else.
+  links:
+    - label: View on GitHub
+      url: https://github.com/ShashankRaoCoding/kyoyu
+
+- name: Theory Zero
+  summary: A work-in-progress free novelette weaving together biology, history and social contract theory to systematise the way information flows in our world. Functionally, it expands on memetics with a macro view.
+  links:
+    - label: Read
+      url: https://shashankraocoding.github.io/Theory-Zero/
+
+- name: "Think Pythonically: learn Python the better way"
+  summary: A Python crash course that teaches you not just the syntax, but how to think like the Python interpreter. It covers the untaught rules of pythonic thinking, the things I learnt the hard way over 6+ years. Don't just write Python, understand it.
+  links:
+    - label: Read
+      url: https://shashankraocoding.github.io/thinkpythonically/
+
+- name: "Ideate2D: make games in Python, visually and intuitively"
+  summary: A WYSIWYG 2D game engine built on PyGame. Its drag-and-drop scene editor generates Python code designed for customisation, so it's accessible without sacrificing flexibility.
+  links:
+    - label: Download
+      url: https://shashankraocoding.github.io/Ideate2D/Ideate2D.html
+
+- name: Chirp
+  summary: An AI interface that overlays onto your screen, appearing and disappearing as you need it. It uses local LLMs with Ollama, for privacy and convenience.
+  links:
+    - label: Download
+      url: https://shashankraocoding.github.io/Chirp/Chirp.html
+
+- name: GWASExplorer.com
+  summary: A free, open-source, no-code browser-based GWAS summary statistics visualiser designed to adapt to your data's format. Not affiliated with the GWAS Explorer by the NCI.
+  note: Deprecated, and succeeded by AllPlot in the tools section.
+  links:
+    - label: Open AllPlot
+      url: /Tools/AllPlot

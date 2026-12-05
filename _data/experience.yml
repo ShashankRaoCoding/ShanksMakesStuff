@@ -1,0 +1,41 @@
+# Work and research experience, newest first. Rendered as a timeline.
+# when: shown in the date column. points: bullet list (Markdown allowed).
+
+- org: Bioscience Conference 2026
+  role: Lead organiser
+  when: Oct 2026
+  points:
+    - One of three lead organisers, covering logistics, speaker outreach and anchoring on the day.
+
+- org: King's College London, Freydin Lab
+  role: KURF Fellow
+  when: Summer 2026
+  points:
+    - Ran a metabolite-wide association analysis on a twin cohort to explore inverse comorbidity between PMOS (formerly PCOS) and endometriosis.
+    - Built Python command-line tools in a Unix-pipe style for mass univariate regression, phenotype derivation and data cleaning, run on an HPC cluster.
+
+- org: GSK
+  role: Placement year, Translational Omics
+  when: 2025 – 2026
+  points:
+    - Placement year in computational biology, working on benchmarking gene regulatory networks against expression data.
+
+- org: BSRA
+  role: Summer Research Intern
+  when: 2 Jun – 27 Jul 2025
+  points:
+    - Awarded the BSRA Summer Studentship Grant 2025 and worked as part of Professor Anna Murray's team at the University of Exeter.
+    - Performed Mendelian randomisation analysis to investigate the possibility of causal links between hot flushes and insomnia.
+    - "Read more in the [blog post](/Blog/Using-Genomics-to-Explore-if-Hot-Flushes-Cause-Insomnia)."
+
+- org: University of Exeter
+  role: Summer Intern
+  when: 21 Jul – 31 Aug 2024
+  points:
+    - Summer intern in a GWAS-focused lab, working on bioinformatics tools and variant data visualisation.
+
+- org: Rudgwick Medical Centre
+  role: Summer Intern
+  when: 13 Jun – 20 Jul 2024<br>1 – 16 Sep 2024
+  points:
+    - Fine-tuned OpenAI's Whisper model to transcribe consultations, exploring the cutting edge of AI fine-tuning while working towards a product with real societal impact.

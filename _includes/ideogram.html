@@ -1,0 +1,25 @@
+{%- comment -%}
+  Site navigation drawn as a chromosome ideogram.
+  Each nav entry in _config.yml is one band; the band for the current section is stained.
+  A centromere pinch sits after the first band (Home), like the short arm of a chromosome.
+{%- endcomment -%}
+<nav class="ideogram" aria-label="Site sections">
+  <ol>
+    {%- for item in site.nav -%}
+      {%- assign current = false -%}
+      {%- if item.url == "/" -%}
+        {%- if page.url == "/" or page.url == "/index.html" -%}{%- assign current = true -%}{%- endif -%}
+      {%- else -%}
+        {%- assign prefix = page.url | slice: 0, item.url.size -%}
+        {%- if prefix == item.url -%}{%- assign current = true -%}{%- endif -%}
+      {%- endif -%}
+      <li class="band band-{{ forloop.index }}{% if current %} is-current{% endif %}">
+        <a href="{{ item.url | relative_url }}"{% if current %} aria-current="page"{% endif %}>
+          <span class="band-stain" aria-hidden="true"></span>
+          <span class="band-label">{{ item.title }}</span>
+        </a>
+      </li>
+      {%- if forloop.first -%}<li class="centromere" aria-hidden="true"><span></span></li>{%- endif -%}
+    {%- endfor -%}
+  </ol>
+</nav>

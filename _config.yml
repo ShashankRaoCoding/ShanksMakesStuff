@@ -1,0 +1,55 @@
+title: ShanksMakesStuff
+description: Shashank Rao's projects, research and writing — computational biology, tools and the odd novelette.
+author: Shashank Rao
+url: "https://www.shanksmakesstuff.com"
+baseurl: ""
+lang: en-GB
+
+image: /assets/img/og-image.webp
+
+github_username: ShashankRaoCoding
+email: shashank.jrao@outlook.com
+linkedin: https://www.linkedin.com/in/shashank-rao-3927ab2a9/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-redirect-from
+
+feed:
+  path: Blog/feed.xml
+
+# The nav is drawn as a chromosome ideogram; each entry is one band.
+nav:
+  - title: Home
+    url: /
+  - title: Projects
+    url: /Project-Pages/
+  - title: Blog
+    url: /Blog/
+  - title: Tools
+    url: /Tools/
+  - title: Links
+    url: /Links/
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
+  - scope:
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
