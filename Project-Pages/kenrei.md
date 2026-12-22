@@ -126,6 +126,9 @@ body{overflow-x:hidden}
     <figure>
       <img src="/utils/Attachments/kenrei/deck-from-draft.gif" alt="Clicking Make slides on the draft, opening the Draft panel, adding a cited sentence and a figure to the Estimators slide, arranging them, then previewing the deck.">
     </figure>
+    <figure>
+      <img src="/utils/Attachments/kenrei/deck-graphs.gif" alt="Graphs are animated.">
+    </figure>
   </div>
 </section>
 
