@@ -7,7 +7,7 @@ These are a collection of tools I’ve written to make my life easier. Feel free
 
 ## In development
 
-- [kenkyu 研究](https://github.com/ShashankRaoCoding/kenkyu): a local, LLM-free claim library for literature reviews, with a writing space that suggests citations as you write
+- [kenrei](/projects/kenrei/): a local, LLM-free claim library for literature reviews, with a writing space that suggests citations as you write
 - [Nagare 流](https://github.com/ShashankRaoCoding/nagare) *(beta)*: a node editor for Python functions; wire functions together in the browser and export the graph as a plain Python script
 - [Tsuki](https://github.com/ShashankRaoCoding/tsuki): a task and knowledge management app
 

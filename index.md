@@ -18,17 +18,17 @@ Outside the lab and code editor, I play the guitar, write fantasy stories, and o
 
 ## Personal Projects
 
-> **kenkyu 研究**
+> **kenrei**
 >
-> A local, LLM-free claim library for literature reviews. Annotate papers with the claims they support, then search those claims while you write: finish a sentence and the papers that back it appear beside it, ready to cite. Includes a Markdown writing space with live citations and a self-building reference list.
+> Write the sentence, find the citation. A local, LLM-free claim library for literature reviews: annotate papers with the claims they support, then finish a sentence and the papers that back it appear beside it, ready to cite. Includes a Markdown writing space with live citations and argument checks, and slide decks that cite and animate.
 >
-> [GitHub](https://github.com/ShashankRaoCoding/kenkyu)
+> [Read more](/projects/kenrei/) · [GitHub](https://github.com/ShashankRaoCoding/kenrei)
 
 ---
 
 > **Nagare 流** *(beta)*
 >
-> A node editor for Python functions, in the spirit of Blender’s node editor. Write ordinary type-hinted functions, wire them up as nodes in the browser, and the graph re-runs live with caching, previews, and export to a plain Python script. Nagare also powers **Flows** in kenkyu, so figures in a document stay linked to the workflow that made them.
+> A node editor for Python functions, in the spirit of Blender’s node editor. Write ordinary type-hinted functions, wire them up as nodes in the browser, and the graph re-runs live with caching, previews, and export to a plain Python script. Nagare also powers **Flows** in kenrei, so figures in a document stay linked to the workflow that made them.
 >
 > [GitHub](https://github.com/ShashankRaoCoding/nagare)
 
